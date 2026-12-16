@@ -13,7 +13,7 @@ jobs:
       matrix:
         os: [ubuntu-latest, ubuntu-20.04]
         game: [tf2, hl2dm]
-        sm: ['1.11']
+        sm: ['1.12']
     steps:
       - name: setup env
         shell: bash
