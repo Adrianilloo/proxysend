@@ -365,7 +365,7 @@ class ExtensionConfig(object):
       elif sdk.name in ['sdk2013', 'bms']:
         lib_folder = os.path.join(sdk.path, 'lib', 'public', 'linux32')
       else:
-        lib_folder = os.path.join(sdk.path, 'lib', 'linux')
+        lib_folder = os.path.join(sdk.path, 'lib', 'public', 'linux')
     elif builder.target_platform == 'mac':
       if sdk.name in ['sdk2013', 'bms']:
         lib_folder = os.path.join(sdk.path, 'lib', 'public', 'osx32')
