@@ -4,6 +4,7 @@ on:
     paths-ignore: [LICENSE, README.md]
   pull_request:
     paths-ignore: [LICENSE, README.md]
+  workflow_dispatch:
 jobs:
   build:
     name: ${{matrix.os}}-${{matrix.game}}-sm${{matrix.sm}}
