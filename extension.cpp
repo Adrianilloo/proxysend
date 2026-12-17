@@ -995,7 +995,7 @@ struct callback_t final : prop_reference_t
 			EHANDLE &new_value{new_pData.get<EHANDLE>(0)};
 			pEntity = gamehelpers->ReferenceToEntity(sp_value);
 			if(pEntity) {
-				new_value = pEntity->GetRefEHandle();
+				new_value.Set(pEntity);
 			}
 			return true;
 		}
