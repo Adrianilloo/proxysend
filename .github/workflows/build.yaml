@@ -13,7 +13,7 @@ jobs:
       matrix:
         os: [ubuntu-latest, ubuntu-20.04]
         game: [tf2, hl2dm]
-        sm: ['1.12']
+        sm: ['1.12-dev']
     steps:
       - name: setup env
         shell: bash
@@ -37,14 +37,14 @@ jobs:
         uses: actions/checkout@main
         with:
           repository: alliedmodders/sourcemod
-          ref: ${{matrix.branch}}
+          ref: ${{matrix.sm}}
           path: sourcemod-${{matrix.sm}}
           submodules: recursive
       - name: clone metamod
         uses: actions/checkout@main
         with:
           repository: alliedmodders/metamod-source
-          ref: ${{matrix.branch}}
+          ref: ${{matrix.sm}}
           path: metamod-${{matrix.sm}}
       - name: clone ambuild
         uses: actions/checkout@main
