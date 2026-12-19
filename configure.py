@@ -11,7 +11,7 @@ add_arg('--sm-path', type = str, dest = 'sm_path', default = None, help = "Path 
 add_arg('--enable-debug', action = 'store_const', const = '1', dest = 'debug', help = "Enable debugging symbols")
 add_arg('--enable-optimize', action = 'store_const', const = '1', dest = 'opt', help = "Enable optimization")
 add_arg('-s', '--sdks', default = 'all', dest = 'sdks', help = "Build against specified SDKs;"
-	" valid args are 'all', 'present', or comma-delimited list of engine names (default: %default)")
+	" valid args are 'all', 'present', or comma-delimited list of engine names (default: %(default)s)")
 add_arg('--targets', type = str, dest = 'targets', default = None,
 	help = "Override the target architecture (use commas to separate multiple targets)")
 
