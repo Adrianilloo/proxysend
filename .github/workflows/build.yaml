@@ -68,6 +68,7 @@ jobs:
       - name: build ext
         working-directory: extenson
         run: |
+          ln -s ../sourcemod-${{matrix.sm}}/public/safetyhook
           mkdir build
           cd build
           python ../configure.py --enable-optimize --sm-path="${{github.workspace}}/sourcemod-${{matrix.sm}}" --mms-path="${{github.workspace}}/metamod-${{matrix.sm}}" --sdks=${{matrix.game}}
